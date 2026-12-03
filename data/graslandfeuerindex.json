@@ -5,28 +5,20 @@
     "id": "2627"
   },
   "status": "ok",
-  "retrievedAt": "2026-12-01T23:46:51.460Z",
+  "retrievedAt": "2026-12-03T04:54:15.490Z",
   "source": {
     "provider": "Deutscher Wetterdienst (DWD), CDC Open Data",
     "url": "https://opendata.dwd.de/climate_environment/CDC/derived_germany/fire_danger_index/grassland/forecast/recent/derived_germany_fire_danger_index_grassland_forecast_recent_2627_v2-0--0.csv.gz",
     "productVersion": "v2-0--0",
-    "dataAsOf": "2026-12-01T04:15:00.000Z",
-    "lastModifiedAt": "2026-12-01T04:20:14.000Z",
+    "dataAsOf": "2026-12-03T04:16:00.000Z",
+    "lastModifiedAt": "2026-12-03T04:20:15.000Z",
     "license": "CC BY 4.0"
   },
   "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "index": 1
   },
   "days": [
-    {
-      "date": "2026-12-01",
-      "index": 1
-    },
-    {
-      "date": "2026-12-02",
-      "index": 1
-    },
     {
       "date": "2026-12-03",
       "index": 1
@@ -45,6 +37,14 @@
     },
     {
       "date": "2026-12-07",
+      "index": 1
+    },
+    {
+      "date": "2026-12-08",
+      "index": 1
+    },
+    {
+      "date": "2026-12-09",
       "index": 1
     }
   ]
